@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "yandexcloud",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "folderId",
+        "valueType": "text",
+        "labelKey": "plugin.yandexcloud-dns.access.folderId.label",
+        "placeholderKey": "plugin.yandexcloud-dns.access.folderId.placeholder",
+        "tooltipKey": "plugin.yandexcloud-dns.access.folderId.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "required": true
+      },
+      {
+        "name": "serviceAccountKey",
+        "valueType": "fileText",
+        "labelKey": "plugin.yandexcloud-dns.access.serviceAccountKey.label",
+        "placeholderKey": "plugin.yandexcloud-dns.access.serviceAccountKey.placeholder",
+        "tooltipKey": "plugin.yandexcloud-dns.access.serviceAccountKey.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "secret": true,
+        "required": true,
+        "validateWhen": [
+          {
+            "field": "serviceAccountKey",
+            "op": "notIn",
+            "values": [],
+            "validator": "json_object"
+          }
+        ]
+      }
+    ]
+  }
+}

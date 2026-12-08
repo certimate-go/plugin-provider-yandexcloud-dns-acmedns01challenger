@@ -1,4 +1,11 @@
 {
   "plugin.yandexcloud-dns.name": "Yandex Cloud - DNS",
-  "plugin.yandexcloud-dns.description": "通过 Yandex Cloud - DNS 完成 ACME DNS-01 验证。"
+  "plugin.yandexcloud-dns.description": "通过 Yandex Cloud - DNS 完成 ACME DNS-01 验证。",
+  "plugin.yandexcloud-dns.access.name": "Yandex Cloud",
+  "plugin.yandexcloud-dns.access.folderId.label": "Yandex Cloud 项目文件夹 ID",
+  "plugin.yandexcloud-dns.access.folderId.placeholder": "请输入 Yandex Cloud 项目文件夹 ID",
+  "plugin.yandexcloud-dns.access.folderId.tooltip": "这是什么？请参阅 <a href=\"https://yandex.cloud/en/docs/resource-manager/operations/folder/get-id\" target=\"_blank\">https://yandex.cloud/en/docs/resource-manager/operations/folder/get-id</a>",
+  "plugin.yandexcloud-dns.access.serviceAccountKey.label": "Yandex Cloud 服务账号授权密钥",
+  "plugin.yandexcloud-dns.access.serviceAccountKey.placeholder": "请输入Yandex Cloud 服务账号授权密钥\r\n\r\n{\r\n  \"id\": \"AUTHORIZED_KEY_ID\",\r\n  \"service_account_id\": \"SERVICE_ACCOUNT_ID\",\r\n  \"created_at\": \"DATE\",\r\n  \"key_algorithm\": \"RSA_2048\",\r\n  \"public_key\": \"ENCODED_PUBLIC_KEY\",\r\n  \"private_key\": \"ENCODED_PRIVATE_KEY\"\r\n}",
+  "plugin.yandexcloud-dns.access.serviceAccountKey.tooltip": "这是什么？请参阅 <a href=\"https://yandex.cloud/en/docs/iam/operations/authentication/manage-authorized-keys\" target=\"_blank\">https://yandex.cloud/en/docs/iam/operations/authentication/manage-authorized-keys</a>"
 }
